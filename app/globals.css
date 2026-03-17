@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-anthracite: #1C1008;
+  --color-anthracite-light: #2C1A0A;
+  --color-off-white: #F8EDE3;
+  --color-white: #FFFFFF;
+  --color-metal: #A89070;
+  --color-metal-light: #C8AE90;
+  --color-cta: #8D493A;
+  --color-cta-hover: #6D3328;
+  --color-text-primary: #1C1008;
+  --color-text-muted: #7A6550;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-off-white);
+    color: var(--color-text-primary);
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'DM Serif Display', Georgia, serif;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background-color: var(--color-cta);
+    color: white;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-6 py-3 bg-cta hover:bg-cta-hover text-white font-medium rounded-sm transition-all duration-200 text-sm tracking-wide;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-6 py-3 border border-white/50 hover:border-white text-white font-medium rounded-sm transition-all duration-200 text-sm tracking-wide hover:bg-white/5;
+  }
+
+  .btn-outline-dark {
+    @apply inline-flex items-center gap-2 px-6 py-3 border border-anthracite hover:bg-anthracite text-anthracite hover:text-white font-medium rounded-sm transition-all duration-200 text-sm tracking-wide;
+  }
+
+  .section-label {
+    @apply text-xs font-semibold tracking-[0.2em] uppercase text-metal;
+  }
+
+  .section-heading {
+    @apply font-serif text-3xl md:text-4xl lg:text-5xl text-anthracite leading-tight;
+  }
+
+  .section-heading-light {
+    @apply font-serif text-3xl md:text-4xl lg:text-5xl text-white leading-tight;
+  }
+
+  .card-dark {
+    @apply bg-anthracite border border-anthracite-light/50 rounded-sm;
+  }
+
+  .divider-metal {
+    @apply w-12 h-[2px] bg-metal;
+  }
+
+  .divider-cta {
+    @apply w-12 h-[2px] bg-cta;
+  }
+
+  .photo-placeholder {
+    @apply bg-anthracite-light flex items-center justify-center text-metal text-sm font-mono text-center p-4;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .border-metal-subtle {
+    border-color: rgba(168, 144, 112, 0.2);
+  }
+
+  .bg-anthracite-gradient {
+    background: linear-gradient(180deg, #1C1008 0%, #0E0804 100%);
+  }
+
+  .metal-shimmer {
+    background: linear-gradient(135deg, #A89070 0%, #C8AE90 50%, #A89070 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+/* Custom scrollbar for desktop */
+@media (min-width: 1024px) {
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-off-white);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-metal);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-cta);
+  }
+}
+
+/* Before/after slider styles */
+.before-after-slider {
+  position: relative;
+  overflow: hidden;
+  cursor: ew-resize;
+}
+
+.before-after-slider .after-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  transition: clip-path 0.1s;
+}
+
+/* Accordion animation */
+.accordion-content {
+  overflow: hidden;
+  transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+}
+
+/* Form step transitions */
+.form-step {
+  animation: fadeUp 0.4s ease-out forwards;
+}
+
+/* Marquee pause on hover */
+.marquee-wrapper:hover .marquee-track {
+  animation-play-state: paused;
+}
