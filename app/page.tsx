@@ -84,7 +84,7 @@ const featuredProjects = [
     type: 'Ácsmunka',
     material: 'Terrán Zenit',
     badge: 'Ácsmunka',
-    badgeColor: 'bg-blue-900/80',
+    badgeColor: 'bg-amber-900/70',
     beforeSrc: '/Picturesofwork/felujitaskorhadtfa.jpg',
     afterSrc: '/Picturesofwork/tetofelujitas.jpg',
   },
@@ -95,7 +95,7 @@ const featuredProjects = [
     type: 'Ácsmunka',
     material: 'Bramac Reviva Novo',
     badge: 'Ácsmunka',
-    badgeColor: 'bg-blue-900/80',
+    badgeColor: 'bg-amber-900/70',
     beforeSrc: '/Picturesofwork/szerkezet.jpg',
     afterSrc: '/Picturesofwork/tetofelul.jpg',
   },
@@ -106,8 +106,8 @@ const featuredProjects = [
     type: 'Bádogosipar',
     material: 'PREFA csatorna + lemez',
     badge: 'Bádogosipar',
-    badgeColor: 'bg-slate-700/80',
-    beforeSrc: '/Picturesofwork/falszerkezet.jpg',
+    badgeColor: 'bg-amber-900/70',
+    beforeSrc: '/Picturesofwork/simatetofelul.jpg',
     afterSrc: '/Picturesofwork/hazborito.jpg',
   },
   {
@@ -351,7 +351,6 @@ export default function HomePage() {
                   href={service.href}
                   className="block card-dark p-6 group hover:border-metal/40 transition-all duration-300 h-full"
                 >
-                  <div className="text-3xl mb-4">{service.icon}</div>
                   <div className="w-8 h-[1px] bg-metal/40 mb-4 group-hover:w-14 transition-all duration-300" />
                   <h3 className="text-white font-serif text-lg leading-tight mb-3 group-hover:text-metal-light transition-colors">
                     {service.title}

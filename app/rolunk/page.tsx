@@ -271,7 +271,6 @@ export default function RolunkPage() {
             >
               {values.map((val, i) => (
                 <motion.div key={val.title} variants={fadeUp} custom={i} className="text-center">
-                  <div className="text-5xl mb-5">{val.icon}</div>
                   <h3 className="font-serif text-2xl text-anthracite mb-3">{val.title}</h3>
                   <div className="w-8 h-[2px] bg-cta mx-auto mb-4" />
                   <p className="text-text-muted leading-relaxed">{val.desc}</p>
