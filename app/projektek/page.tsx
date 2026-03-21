@@ -40,8 +40,8 @@ const projects = [
     year: '2023',
     tags: ['Bádogosipar', 'Veszprém megye'],
     desc: 'Komplett PREFA csatornarendszer telepítése és korcolt lemezfedés készítése. Kémény- és falszegélyek kialakítása.',
-    beforeSrc: '/Picturesofwork/falszerkezet.jpg',
-    afterSrc: '/Picturesofwork/hazborito.jpg',
+    beforeSrc: '/Picturesofwork/lecezes.jpg',
+    afterSrc: '/Picturesofwork/lmezfedes.jpg',
   },
   {
     id: 4,
@@ -57,15 +57,15 @@ const projects = [
   },
   {
     id: 5,
-    title: 'Polikarbonát teraszfedés + Thermowood burkolat',
+    title: 'Polikarbonát teraszfedés',
     location: 'Vilonya',
     type: 'Kültéri',
     material: 'Polikarbonát + Thermowood',
     year: '2024',
     tags: ['Kültéri', 'Veszprém megye'],
-    desc: 'Meglévő terasz fedése opál polikarbonát lapokkal, Thermowood homlokzati burkolat kialakítása. Árnyékolástechnikával kombinálva.',
-    beforeSrc: '/Picturesofwork/kintifatarto.jpg',
-    afterSrc: '/Picturesofwork/teraszpoli.jpg',
+    desc: 'Meglévő terasz fedése opál polikarbonát lapokkal. Árnyékolástechnikával kombinálva.',
+    beforeSrc: '/Picturesofwork/teraszelotte.jpg',
+    afterSrc: '/Picturesofwork/teraszutana.jpg',
   },
   {
     id: 6,
@@ -76,8 +76,8 @@ const projects = [
     year: '2024',
     tags: ['Kültéri', 'Balatonkenese'],
     desc: 'Magas szintű VEKA könnyűszerkezetes hétvégi ház összeszerlése vízparti telken. Komplett kulcsrakész megoldás alapoktól a tetőig.',
-    beforeSrc: '/Picturesofwork/kintifapadlo.jpg',
-    afterSrc: '/Picturesofwork/eloteto.jpg',
+    beforeSrc: '/Picturesofwork/falszerkezet.jpg',
+    afterSrc: '/Picturesofwork/vekakonnyufahaz.jpg',
   },
 ];
 

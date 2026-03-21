@@ -84,7 +84,7 @@ const featuredProjects = [
     type: 'Ácsmunka',
     material: 'Terrán Zenit',
     badge: 'Ácsmunka',
-    badgeColor: 'bg-amber-900/70',
+    badgeColor: 'bg-blue-900/80 text-blue-200',
     beforeSrc: '/Picturesofwork/felujitaskorhadtfa.jpg',
     afterSrc: '/Picturesofwork/tetofelujitas.jpg',
   },
@@ -95,7 +95,7 @@ const featuredProjects = [
     type: 'Ácsmunka',
     material: 'Bramac Reviva Novo',
     badge: 'Ácsmunka',
-    badgeColor: 'bg-amber-900/70',
+    badgeColor: 'bg-blue-900/80 text-blue-200',
     beforeSrc: '/Picturesofwork/szerkezet.jpg',
     afterSrc: '/Picturesofwork/tetofelul.jpg',
   },
@@ -106,9 +106,9 @@ const featuredProjects = [
     type: 'Bádogosipar',
     material: 'PREFA csatorna + lemez',
     badge: 'Bádogosipar',
-    badgeColor: 'bg-amber-900/70',
-    beforeSrc: '/Picturesofwork/simatetofelul.jpg',
-    afterSrc: '/Picturesofwork/hazborito.jpg',
+    badgeColor: 'bg-slate-700/80 text-slate-200',
+    beforeSrc: '/Picturesofwork/lecezes.jpg',
+    afterSrc: '/Picturesofwork/lmezfedes.jpg',
   },
   {
     id: 4,
@@ -117,7 +117,7 @@ const featuredProjects = [
     type: 'Hőszigetelés',
     material: 'Bachl PIR',
     badge: 'Hőszigetelés',
-    badgeColor: 'bg-amber-900/70',
+    badgeColor: 'bg-amber-900/80 text-amber-200',
     beforeSrc: '/Picturesofwork/szigeteles.jpg',
     afterSrc: '/Picturesofwork/tetofelujitas2.jpg',
   },
@@ -171,7 +171,7 @@ function ProjectCard({ project }: { project: typeof featuredProjects[0] }) {
 
         {/* Badge */}
         <span
-          className={`absolute bottom-3 left-3 text-xs text-white font-medium px-2 py-1 rounded-sm backdrop-blur-sm ${project.badgeColor}`}
+          className={`absolute bottom-3 left-3 text-xs font-medium px-2 py-1 rounded-sm backdrop-blur-sm ${project.badgeColor}`}
         >
           {project.badge}
         </span>
