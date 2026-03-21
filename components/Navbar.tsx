@@ -11,25 +11,21 @@ const services = [
     href: '/szolgaltatasok/acsmunka',
     title: 'Ácsmesterség & Tetőszerkezetek',
     desc: 'Új szerkezetek, BSH tartók, javítás, diagnosztika',
-    icon: '🏗️',
   },
   {
     href: '/szolgaltatasok/badogosipar',
     title: 'Bádogosipar & Fémfedések',
     desc: 'Korcolt lemez, PREFA csatorna, VMZINC rendszerek',
-    icon: '🔩',
   },
   {
     href: '/szolgaltatasok/hoszigeteles',
     title: 'Hőszigetelés & Palacsere',
     desc: 'Bachl PIR, kőzetgyapot, napelem-előkészítés',
-    icon: '🧱',
   },
   {
     href: '/szolgaltatasok/kulteri-szerkezetek',
     title: 'Kültéri Életterek',
     desc: 'Teraszfedés, Velux ablakok, VEKA szerkezetek',
-    icon: '🌿',
   },
 ];
 
@@ -151,7 +147,6 @@ export function Navbar() {
                               onClick={() => setServiceDropOpen(false)}
                               className="flex gap-3 p-3 rounded-sm hover:bg-white/5 group transition-colors"
                             >
-                              <span className="text-xl flex-shrink-0">{s.icon}</span>
                               <div>
                                 <div className="text-white text-sm font-medium group-hover:text-white transition-colors leading-tight">
                                   {s.title}
@@ -275,7 +270,6 @@ export function Navbar() {
                         onClick={() => setMobileOpen(false)}
                         className="flex items-center gap-2.5 py-2 text-white/80 hover:text-white text-sm"
                       >
-                        <span>{s.icon}</span>
                         <span>{s.title}</span>
                       </Link>
                     ))}
