@@ -284,7 +284,6 @@ export default function KapcsolatPage() {
                                   {...register('serviceType')}
                                   className="sr-only"
                                 />
-                                <span className="text-2xl flex-shrink-0">{st.icon}</span>
                                 <span className="text-sm font-medium text-text-primary">
                                   {st.label}
                                 </span>

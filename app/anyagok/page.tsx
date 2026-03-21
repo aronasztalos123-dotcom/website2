@@ -159,7 +159,6 @@ export default function AnyagokPage() {
                 variants={stagger}
               >
                 <motion.div variants={fadeUp} className="flex items-center gap-3 mb-8">
-                  <span className="text-2xl">{group.icon}</span>
                   <div>
                     <h2 className="font-serif text-2xl md:text-3xl text-anthracite">
                       {group.category}

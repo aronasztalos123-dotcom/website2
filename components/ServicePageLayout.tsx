@@ -153,7 +153,6 @@ export function ServicePageLayout({
                   custom={i}
                   className="bg-white border border-anthracite/10 rounded-sm p-5 hover:border-cta/30 hover:shadow-sm transition-all"
                 >
-                  <div className="text-2xl mb-3">{svc.icon}</div>
                   <h3 className="font-semibold text-text-primary mb-2 text-sm sm:text-base">
                     {svc.title}
                   </h3>
